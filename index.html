@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forma — главная, демо сайта ремонта</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="./">Forma</a>
+      <button class="menu-btn" type="button" aria-expanded="false">Меню</button>
+      <nav>
+        <a href="./" aria-current="page">Главная</a>
+        <a href="kuhnya.html">Кухня</a>
+        <a href="smeta.html">Смета</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+      <a class="btn" href="#zayavka">Заявка</a>
+    </div>
+    <div class="wrap anchors">
+      <a href="#format">Форматы</a>
+      <a href="#primery">Примеры</a>
+      <a href="#etapy">Этапы</a>
+      <a href="#zayavka">Заявка</a>
+    </div>
+  </header>
+  <p class="wrap sign">Макет · Сергиевский Егор Андреевич</p>
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="badge">Демо сайта компании</span>
+        <h1>Квартира. Смета. Срок.</h1>
+        <p class="lead">Учебный сайт бригады «Forma». На этой странице форматы, примеры, ход объекта и заявка. Кухня и полная смета открываются отдельно.</p>
+        <p><a class="btn" href="#format">Смотреть форматы</a></p>
+      </div>
+      <div class="photo">
+        <img src="photos/living.jpg" alt="Комната после ремонта: светлый пол, диван и большое окно">
+        <p>Комната после ремонта. Учебный кадр, не объект бригады.</p>
+      </div>
+    </div>
+
+    <section class="section" id="format">
+      <div class="wrap">
+        <h2>Три формата</h2>
+        <p class="lead">Срок и вилка цены стоят до старта. Итог появляется после замера: площадь, список работ и список материалов.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Косметика</h3>
+            <p class="price">14 дней · от 9 000 ₽/м²</p>
+            <p>Квартира остаётся жилой. Мебель сдвигаем в центр комнаты и закрываем.</p>
+            <ol class="steps">
+              <li>Стены: шпаклёвка и окраска.</li>
+              <li>Пол: подложка и покрытие, которое уже выбрано.</li>
+              <li>Плинтус и обналичка.</li>
+              <li>Свет: замена светильников на готовых точках.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>Капитальный</h3>
+            <p class="price">45 дней · от 18 000 ₽/м²</p>
+            <p>Квартира на время работ пустая. Берём проект клиента или снимаем эскиз на замере.</p>
+            <ol class="steps">
+              <li>Демонтаж старой отделки.</li>
+              <li>Стяжка и выравнивание стен.</li>
+              <li>Электрика и сантехника по новой схеме.</li>
+              <li>Санузел: плитка, душевая, мебель после затирки.</li>
+              <li>Финиш комнат и уборка.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>Кухня</h3>
+            <p class="price">21 день · от 140 000 ₽</p>
+            <p>Готовим помещение под гарнитур. Гарнитур, техника и столешница приходят по заказу клиента.</p>
+            <ol class="steps">
+              <li>Фартук, пол и плинтус.</li>
+              <li>Свет и розетки под будущие шкафы.</li>
+              <li>Выводы воды в месте мойки.</li>
+            </ol>
+            <p><a href="kuhnya.html">Открыть страницу кухни</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="primery">
+      <div class="wrap">
+        <h2>Примеры</h2>
+        <p class="lead">Четыре учебных кадра. Адресов и пар «до и после» в макете нет: так видно, как галерея сидит на длинной странице.</p>
+        <div class="gallery">
+          <figure>
+            <img src="photos/kitchen.jpg" alt="Кухня со светлым дубом и белым фартуком">
+            <figcaption>Кухня. Фасады, фартук и свет. Состав работ и 21 день расписаны на отдельной странице. <a href="kuhnya.html">Кухня</a></figcaption>
+          </figure>
+          <figure>
+            <img src="photos/bathroom.jpg" alt="Санузел с серой плиткой и стеклянной душевой">
+            <figcaption>Санузел. Плитка и стеклянная душевая. Этот объём входит в капитальный ремонт, в косметику его не ставим.</figcaption>
+          </figure>
+          <figure>
+            <img src="photos/living.jpg" alt="Комната с диваном, светлым полом и большим окном">
+            <figcaption>Комната. Стены, пол и окно. На косметике мебель остаётся в квартире, на капитальном комнату освобождают.</figcaption>
+          </figure>
+          <figure>
+            <img src="photos/bedroom.jpg" alt="Спальня с деревянной кроватью и льняным текстилем">
+            <figcaption>Спальня. Пол, стены и текстиль. Текстиль на кадре учебный, в смету бригады он не входит.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="etapy">
+      <div class="wrap">
+        <h2>Как идёт объект</h2>
+        <p class="lead">Один прораб ведёт срок и пишет в чат, что закрыто за день. Ниже ход капитального ремонта. На косметике и кухне те же шаги, короче по дням.</p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Дни 1–5. Замер уже позади</h3>
+            <p>Смета подписана, дата старта стоит в ней. В первый день закрываем полы, которые остаются, и вывозим то, что идёт под снос.</p>
+            <p>Вечером в чате: фото демонтажа и список того, что уехало.</p>
+          </article>
+          <article class="card">
+            <h3>Дни 6–18. Грязные работы</h3>
+            <p>Стяжка, штробы, выводы воды и электрики. В квартире в эти дни нет финишных материалов: их привозим к следующей неделе.</p>
+            <p>Новая точка света или перенос мойки попадает в смету отдельной строкой. Как это устроено, написано на странице сметы.</p>
+            <p><a href="smeta.html">Как устроена смета</a></p>
+          </article>
+          <article class="card">
+            <h3>Дни 19–35. Инженерия и плитка</h3>
+            <p>Собираем щиток, ставим подрозетники, кладём плитку в санузле. Прораб сверяет раскладку с эскизом до затирки.</p>
+            <p>Раз в неделю — короткий созвон: что закрыто и что ждёт материал.</p>
+          </article>
+          <article class="card">
+            <h3>Дни 36–45. Финиш и список сдачи</h3>
+            <p>Окраска, пол, плинтус, свет, уборка. Сдача идёт по строкам сметы: каждая строка либо закрыта, либо перенесена отдельным согласием.</p>
+            <p>После сдачи остаётся чат и список, по которому принимали квартиру.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="zayavka">
+      <div class="wrap grid-2">
+        <div>
+          <h2>Заявка на вилку</h2>
+          <p class="lead">Напишите метраж и формат. В этом макете заявка остаётся на странице.</p>
+          <p>Тот же бланк лежит на странице контактов: район, метраж и что считать.</p>
+          <p><a href="kontakty.html">Открыть контакты</a></p>
+        </div>
+        <form class="card" id="lead">
+          <label>Имя<input name="name" required></label>
+          <label>Телефон<input name="phone" required inputmode="tel" placeholder="+7"></label>
+          <label>Метраж
+            <select name="size">
+              <option>до 40 м²</option>
+              <option>40–70 м²</option>
+              <option>больше 70 м²</option>
+            </select>
+          </label>
+          <label>Что считаем
+            <select name="job">
+              <option>Косметика</option>
+              <option>Капитальный</option>
+              <option>Кухня</option>
+            </select>
+          </label>
+          <label>Комментарий<textarea name="note" placeholder="Район и что уже решили по материалам"></textarea></label>
+          <button class="btn" type="submit">Отправить замер</button>
+          <p class="ok" id="ok">Макет: замер остался на странице.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Учебный пример. Бригады «Forma» нет. Цены на страницах — ориентир для макета, не оферта.</div>
+  </footer>
+  <script src="menu.js"></script>
+  <script>
+    document.getElementById("lead").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("ok").classList.add("show");
+    });
+  </script>
+</body>
+</html>

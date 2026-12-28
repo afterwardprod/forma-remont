@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Смета — Forma, демо сайта ремонта</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="./">Forma</a>
+      <button class="menu-btn" type="button" aria-expanded="false">Меню</button>
+      <nav>
+        <a href="./">Главная</a>
+        <a href="kuhnya.html">Кухня</a>
+        <a href="smeta.html" aria-current="page">Смета</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+      <a class="btn" href="kontakty.html">К заявке</a>
+    </div>
+  </header>
+  <p class="wrap sign">Макет · Сергиевский Егор Андреевич</p>
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <span class="badge">Смета</span>
+        <h1>Две колонки до старта</h1>
+        <p class="lead">Ниже учебный фрагмент на кухню. Цифры показывают, как выглядит лист: работы отдельно, материалы отдельно. Это не расчёт конкретной квартиры.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap grid-2">
+        <article class="card">
+          <h2>Работы</h2>
+          <table class="sheet">
+            <thead>
+              <tr><th>Строка</th><th>Срок</th><th>Сумма</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Демонтаж фартука и пола</td><td>2 дня</td><td>18 000 ₽</td></tr>
+              <tr><td>Вывоз и мешки</td><td>1 день</td><td>6 000 ₽</td></tr>
+              <tr><td>Пол под гарнитур</td><td>4 дня</td><td>32 000 ₽</td></tr>
+              <tr><td>Фартук</td><td>5 дней</td><td>28 000 ₽</td></tr>
+              <tr><td>Точки света и розетки</td><td>2 дня</td><td>16 000 ₽</td></tr>
+              <tr><td>Выводы мойки</td><td>1 день</td><td>9 000 ₽</td></tr>
+              <tr><td>Уборка и лист для сборщиков</td><td>1 день</td><td>4 000 ₽</td></tr>
+            </tbody>
+          </table>
+          <p class="price">Работы в примере: 113 000 ₽</p>
+        </article>
+        <article class="card">
+          <h2>Материалы</h2>
+          <table class="sheet">
+            <thead>
+              <tr><th>Строка</th><th>Объём</th><th>Сумма</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Смесь для пола</td><td>12 мешков</td><td>7 200 ₽</td></tr>
+              <tr><td>Плитка фартука</td><td>6 м²</td><td>11 400 ₽</td></tr>
+              <tr><td>Затирка и крестики</td><td>1 комплект</td><td>1 600 ₽</td></tr>
+              <tr><td>Кабель и подрозетники</td><td>8 точек</td><td>4 800 ₽</td></tr>
+              <tr><td>Трубы и краны выводов</td><td>1 комплект</td><td>3 900 ₽</td></tr>
+              <tr><td>Плёнка на соседние комнаты</td><td>1 комплект</td><td>900 ₽</td></tr>
+              <tr><td>Грунтовка</td><td>2 банки</td><td>1 200 ₽</td></tr>
+            </tbody>
+          </table>
+          <p class="price">Материалы в примере: 31 000 ₽</p>
+        </article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap grid-2">
+        <article class="card">
+          <h2>Как в акт попадает новая строка</h2>
+          <ol class="steps">
+            <li>На объекте всплывает работа, которой нет в листе. Прораб пишет её в чат в тот же день: что сделать, за сколько и в какой день начать.</li>
+            <li>Клиент отвечает согласием в том же чате. Устное «давайте по ходу» в акт не идёт.</li>
+            <li>Строка дописывается в колонку работ или в колонку материалов, с суммой и днём старта.</li>
+            <li>В акте сдачи у строки стоит дата согласия. Сумма акта равна смете плюс строки, на которые согласие уже есть.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h2>Что видно до пыли</h2>
+          <p>В листе всегда есть площадь, имя прораба, дата старта и две колонки. Вилка на сайте — ориентир макета. После замера приходит такой же лист, уже с метражом квартиры.</p>
+          <p>Кухня из примера выше расписана по дням на своей странице. Замер оставляют в контактах.</p>
+          <p><a href="kuhnya.html">Страница кухни</a></p>
+          <p><a href="kontakty.html">Оставить метраж</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Учебный пример. Бригады «Forma» нет. Строки сметы — образец макета, не оферта.</div>
+  </footer>
+  <script src="menu.js"></script>
+</body>
+</html>

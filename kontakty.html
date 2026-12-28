@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Forma, демо сайта ремонта</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="./">Forma</a>
+      <button class="menu-btn" type="button" aria-expanded="false">Меню</button>
+      <nav>
+        <a href="./">Главная</a>
+        <a href="kuhnya.html">Кухня</a>
+        <a href="smeta.html">Смета</a>
+        <a href="kontakty.html" aria-current="page">Контакты</a>
+      </nav>
+      <a class="btn" href="#zayavka">К заявке</a>
+    </div>
+  </header>
+  <p class="wrap sign">Макет · Сергиевский Егор Андреевич</p>
+  <main>
+    <section class="section" id="zayavka">
+      <div class="wrap grid-2">
+        <div>
+          <span class="badge">Контакты</span>
+          <h1>Замер по городу</h1>
+          <p class="lead">Это адрес заявки. На главной тот же бланк стоит в конце длинной страницы. В этом макете сообщение остаётся здесь.</p>
+          <div class="card">
+            <h3>Как связаться в макете</h3>
+            <p>Телефона и адреса у учебной бригады нет. Замер в сценарии сайта стоит в будни, с 10:00 до 19:00.</p>
+            <p>Для вилки достаточно района, метража и формата: косметика, капитальный или кухня.</p>
+            <p><a href="./#format">Вернуться к форматам</a></p>
+          </div>
+        </div>
+        <form class="card" id="lead">
+          <label>Имя<input name="name" required></label>
+          <label>Телефон<input name="phone" required inputmode="tel" placeholder="+7"></label>
+          <label>Метраж
+            <select name="size">
+              <option>до 40 м²</option>
+              <option>40–70 м²</option>
+              <option>больше 70 м²</option>
+            </select>
+          </label>
+          <label>Что считаем
+            <select name="job">
+              <option>Косметика</option>
+              <option>Капитальный</option>
+              <option>Кухня</option>
+            </select>
+          </label>
+          <label>Комментарий<textarea name="note" placeholder="Район и что уже решили по материалам"></textarea></label>
+          <button class="btn" type="submit">Отправить замер</button>
+          <p class="ok" id="ok">Макет: замер остался на странице.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Учебный пример. Бригады «Forma» нет. Форма показывает ответ на странице и ничего не отправляет.</div>
+  </footer>
+  <script src="menu.js"></script>
+  <script>
+    document.getElementById("lead").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("ok").classList.add("show");
+    });
+  </script>
+</body>
+</html>
